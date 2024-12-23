@@ -1,0 +1,1 @@
+[Lucky Wheel](http://lucky-wheel.alexis-gousseau.com/) was written by [Alexis Gousseau](https://github.com/alexis-gss), copyright (c) 2022 and beyond Alexis Gousseau.
